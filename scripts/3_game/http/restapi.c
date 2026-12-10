@@ -110,11 +110,13 @@ class RestContext
 	/**
 	\brief Processes GET request and returns result (ERestResultState) and/ or stores data int specified file (timeout, error) when finished
 	*/
+	[Obsolete("1.30: To be removed in 1.31")]
 	proto native int FILE( RestCallback cb, string request, string filename );
 
 	/**
 	\brief Processes GET request and returns result (ERestResultState) and/ stores data int specified file immediately (thread blocking operation!)
 	*/
+	[Obsolete("1.30: To be removed in 1.31")]
 	proto native int FILE_now( string request, string filename );
 
 	/**
